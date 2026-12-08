@@ -20,7 +20,7 @@ import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 import org.jspecify.annotations.Nullable;
 
-/** Picks one reachable block at a time. A higher-priority fight can interrupt the job. */
+/** Picks one reachable block at a time, independently of Steve's combat orders. */
 final class SteveWorkGoal extends Goal {
 	private static final int REACH = 3;
 	private static final int WORK_TICKS = 18;
@@ -41,9 +41,13 @@ final class SteveWorkGoal extends Goal {
 		if (!(this.steve.level() instanceof ServerLevel level)) {
 			return false;
 		}
-		this.activity = this.steve.activity();
+		SteveActivity requested = this.steve.activity();
 		long now = level.getGameTime();
-		if (!this.activity.isWork() || this.steve.getTarget() != null || now < this.nextAttemptTick
+		if (this.activity != requested) {
+			this.activity = requested;
+			this.nextAttemptTick = now;
+		}
+		if (!this.activity.isWork() || now < this.nextAttemptTick
 			|| !level.getGameRules().get(GameRules.MOB_GRIEFING)) {
 			return false;
 		}
@@ -68,7 +72,6 @@ final class SteveWorkGoal extends Goal {
 		return this.target != null
 			&& this.steve.level() instanceof ServerLevel level
 			&& this.steve.activity() == this.activity
-			&& this.steve.getTarget() == null
 			&& level.getGameRules().get(GameRules.MOB_GRIEFING)
 			&& this.canWorkAt(level, this.target);
 	}

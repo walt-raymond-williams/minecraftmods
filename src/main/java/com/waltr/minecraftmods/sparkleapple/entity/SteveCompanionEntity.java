@@ -99,12 +99,14 @@ public class SteveCompanionEntity extends TamableAnimal {
 	}
 
 	private boolean canChase() {
-		return this.aggressiveOrders() && this.activity() != SteveActivity.STAY;
+		return this.aggressiveOrders() && this.activity() == SteveActivity.FOLLOW;
 	}
 
 	@Override
 	public boolean canAttack(final LivingEntity target) {
-		return target instanceof Monster && this.aggressiveOrders() && super.canAttack(target);
+		return target instanceof Monster && this.aggressiveOrders()
+			&& (this.activity() == SteveActivity.FOLLOW || this.isWithinMeleeAttackRange(target))
+			&& super.canAttack(target);
 	}
 
 	@Override
@@ -113,8 +115,8 @@ public class SteveCompanionEntity extends TamableAnimal {
 		LivingEntity target = this.getTarget();
 		if (!this.aggressiveOrders()) {
 			this.setTarget(null);
-		} else if (this.activity() == SteveActivity.STAY && target != null
-			&& this.canAttack(target) && this.isWithinMeleeAttackRange(target)
+		} else if (this.activity() != SteveActivity.FOLLOW && !this.visibleWorkActivity().isWork()
+			&& target != null && this.canAttack(target)
 			&& this.getSensing().hasLineOfSight(target) && level.getGameTime() >= this.nextStationaryAttackTick) {
 			this.getLookControl().setLookAt(target);
 			this.swingForAttack(InteractionHand.MAIN_HAND);
