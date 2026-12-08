@@ -16,9 +16,11 @@ Create small, playful Minecraft mods while learning programming, game design, te
 
 - The repository is public on GitHub.
 - The first mod idea is Sparkle Apple: a cheerful custom food item with a simple, short-lived effect.
-- Minecraft version, mod loader, and build system are not selected yet.
+- Parent-approved platform: Minecraft: Java Edition 26.3, Fabric, JDK 25, and the project-provided Gradle wrapper.
 - Do not add external services, purchases, release publishing, personal data, or online features without parent approval.
 
 ## Evidence and Decisions
 
 Clearly distinguish confirmed facts, assumptions, recommendations, and open questions in planning and issue work. Record lasting choices in `docs/current/` and link the matching GitHub issue when one exists.
+
+- Confirmed 2026-12-08: Sparkle Apple will target Minecraft: Java Edition 26.3 with Fabric. Its starter-project work is tracked in GitHub issue #1.

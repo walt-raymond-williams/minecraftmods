@@ -8,8 +8,7 @@ Use this board for the current local work state. GitHub Issues remain the execut
 
 ## Next
 
-- Choose the first Minecraft mod development platform after parent approval. See `docs/current/ROADMAP.md`.
-- Plan and build Sparkle Apple after the platform is selected. See `docs/current/ROADMAP.md`.
+- #1: Build the Sparkle Apple Fabric starter mod. Approved platform: Minecraft: Java Edition 26.3, Fabric, JDK 25, and the project-provided Gradle wrapper.
 
 ## Backlog
 
@@ -22,6 +21,7 @@ Use this board for the current local work state. GitHub Issues remain the execut
 ## Done
 
 - 2026-12-08: Created the GitHub repository and initial agentic project workflow.
+- 2026-12-08: Parent approved Minecraft: Java Edition 26.3 with Fabric, JDK 25, and the project-provided Gradle wrapper for Sparkle Apple. Work is tracked in #1.
 
 ## Update Rules
 
