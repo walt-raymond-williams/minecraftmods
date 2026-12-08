@@ -30,3 +30,7 @@ Use this board for the current local work state. GitHub Issues remain the execut
 - Note its owner, GitHub issue number, and handoff path when applicable.
 - Move completed work to `Done` with its date, issue, commit, and verification result.
 - State the exact missing decision or condition when work is blocked.
+
+## GitHub Update Note
+
+- 2026-12-08: Issue #1's implementation and verification are complete, but the connected GitHub integration returned `403 Resource not accessible by integration` for the completion comment, status-label change, and close request. Close the issue manually after reviewing the pushed `codex/sparkle-apple` branch.
