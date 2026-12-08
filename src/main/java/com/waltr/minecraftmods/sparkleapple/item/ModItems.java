@@ -17,7 +17,7 @@ import net.minecraft.world.item.component.Consumable;
 import net.minecraft.world.item.component.Consumables;
 import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
 
-/** Registers the one friendly food item used by this first version of the mod. */
+/** Registers the items added by the mod. */
 public final class ModItems {
 	private static final ResourceKey<Item> SPARKLE_APPLE_KEY = ResourceKey.create(
 		Registries.ITEM,
@@ -49,6 +49,12 @@ public final class ModItems {
 		new Item.Properties().spawnEgg(ModEntities.STEVE_COMPANION)
 	);
 
+	public static final Item STEVE_COMMAND_BOOK = register(
+		ResourceKey.create(Registries.ITEM, SparkleAppleMod.id("steve_command_book")),
+		SteveCommandBookItem::new,
+		new Item.Properties().stacksTo(1)
+	);
+
 	private ModItems() {
 	}
 
@@ -67,5 +73,7 @@ public final class ModItems {
 			.register(entries -> entries.accept(SPARKLE_APPLE));
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.SPAWN_EGGS)
 			.register(entries -> entries.accept(STEVE_SPAWN_EGG));
+		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
+			.register(entries -> entries.accept(STEVE_COMMAND_BOOK));
 	}
 }

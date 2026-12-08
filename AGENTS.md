@@ -46,12 +46,18 @@ For ordinary, well-scoped work with documented acceptance criteria, agents may v
 - Use a `codex/<feature>` branch for broad or multi-issue work; keep `main` stable.
 - Record important discoveries, decisions, blockers, commit hashes, and verification results in the issue or durable docs.
 
+## Playtesting
+
+- The agent runs the build and launches the modded development client when requested.
+- The parent and child do the in-game playtesting. Provide a short checklist and leave Minecraft ready for them. Use automated gameplay or desktop controls for playtesting only when the user explicitly requests it.
+- When an issue requires a playtest, mark it `status:review` at handoff and keep it open until the human testers report their result. Record build, launch, and playtest results separately.
+
 ## Close-Out
 
 For meaningful implementation work:
 
 1. Update the relevant durable docs, task state, and handoff when needed.
-2. Run the issue's verification commands or record the exact blocker.
+2. Run the issue's build and other non-gameplay verification commands. Record the result and hand off any in-game checks to the human testers.
 3. Check `git status --short` and stage only task-related files.
 4. Commit a coherent change, referencing the issue when practical.
 5. Push to the tracked branch and confirm it is not ahead of upstream.

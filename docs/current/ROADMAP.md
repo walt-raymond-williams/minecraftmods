@@ -41,3 +41,10 @@ Use this section for small mod ideas and planned work. Create a GitHub issue whe
 - First version: Steve follows the player who used the egg, attacks nearby hostile mobs with his sword, and resumes following after combat.
 - Dependencies: The existing Fabric development setup from Sparkle Apple.
 - Verification: Build the mod and check spawning, equipment, following, and combat in a local creative world.
+
+### Add the Steve Command Book
+
+- Status: Awaiting manual playtest
+- Issue: [#3 — Add shared Steve command book and work modes](https://github.com/walt-raymond-williams/minecraftmods/issues/3)
+- Goal: Command every Steve in a local world from one book. Choose Follow, Stay, Mining, or Digging independently of Passive or Aggressive combat.
+- Dependencies: Steve companion spawn egg (#2).

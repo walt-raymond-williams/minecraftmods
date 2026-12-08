@@ -8,6 +8,9 @@ import net.minecraft.client.renderer.entity.HumanoidMobRenderer;
 import net.minecraft.client.renderer.entity.state.HumanoidRenderState;
 import net.minecraft.client.resources.DefaultPlayerSkin;
 import net.minecraft.resources.Identifier;
+import net.minecraft.world.entity.HumanoidArm;
+import net.minecraft.world.item.ItemDisplayContext;
+import net.minecraft.world.item.ItemStack;
 
 /** Renders the companion with Minecraft's familiar wide-arm Steve skin. */
 public class SteveCompanionRenderer extends HumanoidMobRenderer<SteveCompanionEntity, HumanoidRenderState, HumanoidModel<HumanoidRenderState>> {
@@ -23,5 +26,22 @@ public class SteveCompanionRenderer extends HumanoidMobRenderer<SteveCompanionEn
 	@Override
 	public HumanoidRenderState createRenderState() {
 		return new HumanoidRenderState();
+	}
+
+	@Override
+	public void extractRenderState(final SteveCompanionEntity entity, final HumanoidRenderState state, final float partialTicks) {
+		super.extractRenderState(entity, state, partialTicks);
+		ItemStack tool = entity.visibleWorkActivity().makeTool();
+		if (tool.isEmpty()) {
+			return;
+		}
+		// The sword stays in Steve's saved equipment. The rendered tool is only for the current job.
+		if (state.mainArm == HumanoidArm.RIGHT) {
+			state.rightHandItemStack = tool;
+			this.itemModelResolver.updateForLiving(state.rightHandItemState, tool, ItemDisplayContext.THIRD_PERSON_RIGHT_HAND, entity);
+		} else {
+			state.leftHandItemStack = tool;
+			this.itemModelResolver.updateForLiving(state.leftHandItemState, tool, ItemDisplayContext.THIRD_PERSON_LEFT_HAND, entity);
+		}
 	}
 }

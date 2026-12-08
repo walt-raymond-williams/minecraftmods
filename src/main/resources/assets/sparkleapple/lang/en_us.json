@@ -1,5 +1,14 @@
 {
   "item.sparkleapple.sparkle_apple": "Sparkle Apple",
   "item.sparkleapple.steve_spawn_egg": "Steve Spawn Egg",
-  "entity.sparkleapple.steve_companion": "Steve"
+  "entity.sparkleapple.steve_companion": "Steve",
+  "item.sparkleapple.steve_command_book": "Steve Command Book",
+  "screen.sparkleapple.steve_command_book.activity": "Activity for all Steves",
+  "screen.sparkleapple.steve_command_book.follow": "Follow",
+  "screen.sparkleapple.steve_command_book.stay": "Stay",
+  "screen.sparkleapple.steve_command_book.mining": "Mining",
+  "screen.sparkleapple.steve_command_book.digging": "Digging",
+  "screen.sparkleapple.steve_command_book.combat": "Combat for all Steves",
+  "screen.sparkleapple.steve_command_book.passive": "Passive",
+  "screen.sparkleapple.steve_command_book.aggressive": "Aggressive"
 }

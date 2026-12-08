@@ -4,7 +4,7 @@ Use this board for the current local work state. GitHub Issues remain the execut
 
 ## Now
 
-- None.
+- [#3 — Add shared Steve command book and work modes](https://github.com/walt-raymond-williams/minecraftmods/issues/3) (Build passed with ore support. Awaiting parent-and-child playtest.)
 
 ## Next
 

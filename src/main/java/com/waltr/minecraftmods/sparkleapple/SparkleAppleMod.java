@@ -2,6 +2,7 @@ package com.waltr.minecraftmods.sparkleapple;
 
 import com.waltr.minecraftmods.sparkleapple.entity.ModEntities;
 import com.waltr.minecraftmods.sparkleapple.item.ModItems;
+import com.waltr.minecraftmods.sparkleapple.steve.SteveCommandMenu;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
@@ -16,6 +17,7 @@ public class SparkleAppleMod implements ModInitializer {
 	public void onInitialize() {
 		ModEntities.initialize();
 		ModItems.initialize();
+		SteveCommandMenu.initialize();
 		LOGGER.info("Sparkle Apple and Steve companion are ready!");
 	}
 
