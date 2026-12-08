@@ -17,7 +17,7 @@ This roadmap holds durable plans and issue candidates. Create a GitHub issue onl
 
 ### Build Sparkle Apple
 
-- Status: Ready
+- Status: Done
 - Priority: High
 - Issue: #1 — Build the Sparkle Apple Fabric starter mod
 - Owner: Parent and child

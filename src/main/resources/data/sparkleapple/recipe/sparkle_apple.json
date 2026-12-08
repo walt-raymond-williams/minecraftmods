@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GAG",
+    " G "
+  ],
+  "key": {
+    "A": "minecraft:apple",
+    "G": "minecraft:glow_berries"
+  },
+  "result": {
+    "id": "sparkleapple:sparkle_apple",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "sparkleapple",
+  "version": "${version}",
+  "name": "Sparkle Apple",
+  "description": "A cheerful apple with a short sparkle of regeneration.",
+  "authors": [
+    "Minecraft Mods learning project"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.waltr.minecraftmods.sparkleapple.SparkleAppleMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

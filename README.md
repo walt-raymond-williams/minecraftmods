@@ -9,4 +9,10 @@ A parent-and-child project for learning to make simple Minecraft mods together.
 - [Roadmap](docs/current/ROADMAP.md)
 - [Current tasks](docs/current/TASKS.md)
 
-The first mod's Minecraft version, loader, and build tools have not been chosen yet. That decision will be made together in a parent-approved planning task.
+Sparkle Apple is the first mod: a small Fabric mod for Minecraft: Java Edition 26.3. Its starter build is being made in [GitHub issue #1](https://github.com/walt-raymond-williams/minecraftmods/issues/1).
+
+To build it on Windows, run:
+
+```powershell
+.\gradlew.bat build
+```

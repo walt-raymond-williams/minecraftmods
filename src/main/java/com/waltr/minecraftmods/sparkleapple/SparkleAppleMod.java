@@ -1,0 +1,23 @@
+package com.waltr.minecraftmods.sparkleapple;
+
+import com.waltr.minecraftmods.sparkleapple.item.ModItems;
+import net.fabricmc.api.ModInitializer;
+import net.minecraft.resources.Identifier;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+/** Starts the mod and registers its small collection of game content. */
+public class SparkleAppleMod implements ModInitializer {
+	public static final String MOD_ID = "sparkleapple";
+	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+
+	@Override
+	public void onInitialize() {
+		ModItems.initialize();
+		LOGGER.info("Sparkle Apple is ready to shine!");
+	}
+
+	public static Identifier id(String path) {
+		return Identifier.fromNamespaceAndPath(MOD_ID, path);
+	}
+}
