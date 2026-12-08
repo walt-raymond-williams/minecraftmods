@@ -1,5 +1,6 @@
 package com.waltr.minecraftmods.sparkleapple;
 
+import com.waltr.minecraftmods.sparkleapple.entity.ModEntities;
 import com.waltr.minecraftmods.sparkleapple.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.Identifier;
@@ -13,8 +14,9 @@ public class SparkleAppleMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		ModEntities.initialize();
 		ModItems.initialize();
-		LOGGER.info("Sparkle Apple is ready to shine!");
+		LOGGER.info("Sparkle Apple and Steve companion are ready!");
 	}
 
 	public static Identifier id(String path) {

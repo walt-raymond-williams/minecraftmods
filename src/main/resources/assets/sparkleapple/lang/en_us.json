@@ -1,3 +1,5 @@
 {
-  "item.sparkleapple.sparkle_apple": "Sparkle Apple"
+  "item.sparkleapple.sparkle_apple": "Sparkle Apple",
+  "item.sparkleapple.steve_spawn_egg": "Steve Spawn Egg",
+  "entity.sparkleapple.steve_companion": "Steve"
 }

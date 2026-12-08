@@ -34,7 +34,7 @@ Use this section for small mod ideas and planned work. Create a GitHub issue whe
 
 ### Build a Steve companion mod
 
-- Status: Ready
+- Status: Done
 - Issue: [#2 — Add a Steve companion spawn egg](https://github.com/walt-raymond-williams/minecraftmods/issues/2)
 - Owner: Parent and child
 - Goal: Add a Steve Spawn Egg that spawns a generic Steve holding a diamond sword and wearing no armor.

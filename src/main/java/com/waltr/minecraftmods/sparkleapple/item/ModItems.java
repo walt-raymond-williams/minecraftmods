@@ -1,6 +1,7 @@
 package com.waltr.minecraftmods.sparkleapple.item;
 
 import com.waltr.minecraftmods.sparkleapple.SparkleAppleMod;
+import com.waltr.minecraftmods.sparkleapple.entity.ModEntities;
 import java.util.function.Function;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
@@ -42,6 +43,12 @@ public final class ModItems {
 		new Item.Properties().food(SPARKLE_APPLE_FOOD, SPARKLE_APPLE_CONSUMABLE)
 	);
 
+	public static final Item STEVE_SPAWN_EGG = register(
+		ResourceKey.create(Registries.ITEM, SparkleAppleMod.id("steve_spawn_egg")),
+		SteveSpawnEggItem::new,
+		new Item.Properties().spawnEgg(ModEntities.STEVE_COMPANION)
+	);
+
 	private ModItems() {
 	}
 
@@ -54,9 +61,11 @@ public final class ModItems {
 		return Registry.register(BuiltInRegistries.ITEM, itemKey, item);
 	}
 
-	/** Forces the item fields to load, then places Sparkle Apple in Food & Drinks. */
+	/** Forces the item fields to load, then places each item in its friendly creative tab. */
 	public static void initialize() {
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS)
 			.register(entries -> entries.accept(SPARKLE_APPLE));
+		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.SPAWN_EGGS)
+			.register(entries -> entries.accept(STEVE_SPAWN_EGG));
 	}
 }

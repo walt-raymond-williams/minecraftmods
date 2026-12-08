@@ -12,6 +12,9 @@
   "entrypoints": {
     "main": [
       "com.waltr.minecraftmods.sparkleapple.SparkleAppleMod"
+    ],
+    "client": [
+      "com.waltr.minecraftmods.sparkleapple.client.SteveCompanionClient"
     ]
   },
   "depends": {
