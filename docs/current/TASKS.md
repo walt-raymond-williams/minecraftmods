@@ -33,4 +33,4 @@ Use this board for the current local work state. GitHub Issues remain the execut
 
 ## GitHub Update Note
 
-- 2026-12-08: Issue #1's implementation and verification are complete, but the connected GitHub integration returned `403 Resource not accessible by integration` for the completion comment, status-label change, and close request. Close the issue manually after reviewing the pushed `codex/sparkle-apple` branch.
+- 2026-12-08: Issue #1 was closed as completed after its verification comment was posted from the repository's authenticated GitHub CLI. The connected GitHub integration itself remains read-only for issue updates.
