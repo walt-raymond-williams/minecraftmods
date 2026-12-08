@@ -9,6 +9,7 @@ Use this board for the current local work state. GitHub Issues remain the execut
 ## Next
 
 - Choose the first Minecraft mod development platform after parent approval. See `docs/current/ROADMAP.md`.
+- Plan and build Sparkle Apple after the platform is selected. See `docs/current/ROADMAP.md`.
 
 ## Backlog
 

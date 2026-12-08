@@ -15,7 +15,8 @@ Create small, playful Minecraft mods while learning programming, game design, te
 ## Current Constraints
 
 - The repository is public on GitHub.
-- Minecraft version, mod loader, build system, and first mod idea are not selected yet.
+- The first mod idea is Sparkle Apple: a cheerful custom food item with a simple, short-lived effect.
+- Minecraft version, mod loader, and build system are not selected yet.
 - Do not add external services, purchases, release publishing, personal data, or online features without parent approval.
 
 ## Evidence and Decisions
