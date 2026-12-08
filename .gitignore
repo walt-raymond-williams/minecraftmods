@@ -1,0 +1,25 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.iml
+
+# Logs and local configuration
+*.log
+.env
+.env.*
+!.env.example
+
+# Future Java and Minecraft build outputs
+.gradle/
+build/
+out/
+run/
+logs/
+*.class
+
+# Packaged artifacts and crash reports
+*.jar
+crash-reports/
