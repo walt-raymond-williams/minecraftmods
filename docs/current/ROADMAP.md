@@ -30,4 +30,14 @@ This roadmap holds durable plans and issue candidates. Create a GitHub issue onl
 
 ## Future Ideas
 
-Add mod ideas here before turning them into issues. Favor ideas that are safe, small, and enjoyable to build together.
+Use this section for small mod ideas and planned work. Create a GitHub issue when an idea is specific enough to build.
+
+### Build a Steve companion mod
+
+- Status: Ready
+- Issue: [#2 — Add a Steve companion spawn egg](https://github.com/walt-raymond-williams/minecraftmods/issues/2)
+- Owner: Parent and child
+- Goal: Add a Steve Spawn Egg that spawns a generic Steve holding a diamond sword and wearing no armor.
+- First version: Steve follows the player who used the egg, attacks nearby hostile mobs with his sword, and resumes following after combat.
+- Dependencies: The existing Fabric development setup from Sparkle Apple.
+- Verification: Build the mod and check spawning, equipment, following, and combat in a local creative world.

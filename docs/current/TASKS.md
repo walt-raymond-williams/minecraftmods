@@ -13,6 +13,7 @@ Use this board for the current local work state. GitHub Issues remain the execut
 ## Backlog
 
 - Add child-friendly mod ideas after selecting the platform.
+- [#2 — Add a Steve companion spawn egg](https://github.com/walt-raymond-williams/minecraftmods/issues/2) (Parent and child).
 
 ## Blocked
 
