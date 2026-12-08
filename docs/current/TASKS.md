@@ -20,6 +20,7 @@ Use this board for the current local work state. GitHub Issues remain the execut
 
 ## Done
 
+- 2026-12-08: [#4 — Rewrote the Minecraft Mods README](https://github.com/walt-raymond-williams/minecraftmods/issues/4) on `main` (`66b8c99`) and the active development branch. Verified README links, Gradle builds, and client task dry runs on the companion and command book branches.
 - 2026-12-08: #2 — Added and parent play-tested the Steve companion spawn egg on `codex/steve-companion`. `gradlew.bat build` succeeded; the development client loaded the mod; parent confirmed the local creative-world test was good. Implementation commit: `9548519`.
 - 2026-12-08: #1 — Built and manually tested the Sparkle Apple Fabric starter mod on `codex/sparkle-apple`. `gradlew.bat build` succeeded; the development client loaded the mod; Sparkle Apple was found, eaten, and gave Regeneration I. Implementation commit: `05209a6`.
 - 2026-12-08: Created the GitHub repository and initial agentic project workflow.

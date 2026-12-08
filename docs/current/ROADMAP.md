@@ -28,6 +28,12 @@ This roadmap holds durable plans and issue candidates. Create a GitHub issue onl
 - Out of scope: Online features, publishing, extra items, complex custom mechanics, and release distribution.
 - Verification: Launch the development client, obtain or craft Sparkle Apple, eat it, confirm its name/texture/effect, and build the project successfully.
 
+### Rewrite the Minecraft Mods README
+
+- Status: Done
+- Issue: [#4 — Rewrite the Minecraft Mods README](https://github.com/walt-raymond-williams/minecraftmods/issues/4)
+- Goal: Explain what families can play, where the code lives, and how to build, run, and follow the project from GitHub.
+
 ## Future Ideas
 
 Use this section for small mod ideas and planned work. Create a GitHub issue when an idea is specific enough to build.
